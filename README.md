@@ -1,7 +1,7 @@
 # Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds
 
 <p align="center">
-  <a href="https://lab.einsia.ai/frontier3dbench/Frontier3DBench.pdf"><img src="https://img.shields.io/badge/Paper-PDF-B31B1B?style=flat-square" alt="Paper PDF" /></a>
+  <a href="https://arxiv.org/abs/2611.09017"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat-square" alt="Paper arXiv" /></a>
   <a href="https://lab.einsia.ai/frontier3dbench"><img src="https://img.shields.io/badge/Project%20Page-Website-315F85?style=flat-square" alt="Project Page" /></a>
   <a href="https://github.com/Einsia/Frontier3D"><img src="https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github" alt="GitHub Code" /></a>
   <a href="https://huggingface.co/datasets/Einsia/Frontier3DBench"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?style=flat-square&logo=huggingface" alt="Hugging Face Dataset" /></a>
@@ -51,9 +51,10 @@ reference-source attribution remain outside candidate workspaces.
 If you use Frontier3DBench, please cite:
 
 ```bibtex
-@misc{lin2026frontier3dbench,
+@article{lin2026frontier3dbench,
   title = {Frontier3DBench: Benchmarking Coding Agents for 3D Creation across Objects, Scenes, and Interactive Open Worlds},
   author = {Lin, Xinjie and Liu, Qingle and Li, Wenyi and Lam, John and Wang, Xiaoqiu and Hong, Deyao and Gao, Mingju and Jiang, Zheng and Chi, Yizhe and Zheng, Youjie and Xiao, Calvin and Yang, Kaisen and Gao, Huan-ang},
+  journal = {arXiv preprint arXiv:2611.09017},
   year = {2026},
   eprint = {2611.09017},
   archivePrefix = {arXiv},
